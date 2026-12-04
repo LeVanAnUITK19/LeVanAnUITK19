@@ -10,7 +10,30 @@ I build Flutter applications and the backend services that power them, from mobi
 
 ## Featured projects
 
-### 1. XSMN · Full-stack mobile, DevOps and performance engineering
+### 1. TrekViet · Microservices and cloud infrastructure design
+
+[Backend repository](https://github.com/LeVanAnUITK19/Backend-TrekVN) · [Google Play](https://play.google.com/store/apps/details?id=com.trekviet.app&hl=vi)
+
+TrekViet supports hiking discovery and trip tracking. Its gateway routes requests to authentication, trekking, check-in, community and Python agent services. The backend repository includes Docker builds, service-specific CI, observability configuration and Terraform for a proposed single-host AWS environment.
+
+<details>
+<summary>Architecture and Android screenshots</summary>
+
+```mermaid
+flowchart TD
+    Client[Mobile and web clients] --> Gateway[API gateway]
+    Gateway --> Auth[Auth service]
+    Gateway --> Trekking[Trekking service]
+    Gateway --> CheckIn[Check-in service]
+    Gateway --> Community[Community service]
+    Gateway --> Agent[Python agent service]
+```
+
+<a href="https://play.google.com/store/apps/details?id=com.trekviet.app&amp;hl=vi"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphblJufiaJE6xnzUQVDxxAeRtsoqiZinWqleStKw8dectvfahv3LDIB54m6aDL8TcnhaEh5l30kX9ykTBq15P5egg2PWKJM=w526-h296" width="185" alt="TrekViet Android screenshot from Google Play"> <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbd4Q8e_sfsUoBdmxdB_IaXvjuOLKIEYYEvbs7lvVXr2rNHGcdgT4joibeO3b-dqCQrM7WCmxU-54kRvGLh8yUXHcxaUB7h=w526-h296" width="185" alt="Second TrekViet Android screenshot from Google Play"></a>
+
+</details>
+
+### 2. XSMN · Full-stack mobile, DevOps and performance engineering
 
 [Repository](https://github.com/LeVanAnUITK19/XSMN) · [Google Play](https://play.google.com/store/apps/details?id=com.myapp.kqxs.miennam&hl=vi) · [API request flow](https://github.com/LeVanAnUITK19/XSMN/blob/main/docs/request_flow.png)
 
@@ -40,29 +63,6 @@ flowchart TD
 ```
 
 <a href="https://play.google.com/store/apps/details?id=com.myapp.kqxs.miennam&amp;hl=vi"><img src="https://play-lh.googleusercontent.com/TjlcUn_IBcCLDrJ_5QywJw5810v0Rb593K4fEF0oOs15JRn8SROcJfh_EufvYXJgdb40QgmfIxGPNV3fhw3u=w526-h296" width="185" alt="XSMN Android screenshot from Google Play"> <img src="https://play-lh.googleusercontent.com/fljvPOpx4__kPClOjTbW-Sk8afbSVyC6ibezO_veYPSf-7QNrDaMfVSkze3yv2cZ3KG13wTtwf2E3c0PPOgwFQY=w526-h296" width="185" alt="Second XSMN Android screenshot from Google Play"></a>
-
-</details>
-
-### 2. TrekViet · Microservices and cloud infrastructure design
-
-[Backend repository](https://github.com/LeVanAnUITK19/Backend-TrekVN) · [Google Play](https://play.google.com/store/apps/details?id=com.trekviet.app&hl=vi)
-
-TrekViet supports hiking discovery and trip tracking. Its gateway routes requests to authentication, trekking, check-in, community and Python agent services. The backend repository includes Docker builds, service-specific CI, observability configuration and Terraform for a proposed single-host AWS environment.
-
-<details>
-<summary>Architecture and Android screenshots</summary>
-
-```mermaid
-flowchart TD
-    Client[Mobile and web clients] --> Gateway[API gateway]
-    Gateway --> Auth[Auth service]
-    Gateway --> Trekking[Trekking service]
-    Gateway --> CheckIn[Check-in service]
-    Gateway --> Community[Community service]
-    Gateway --> Agent[Python agent service]
-```
-
-<a href="https://play.google.com/store/apps/details?id=com.trekviet.app&amp;hl=vi"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphblJufiaJE6xnzUQVDxxAeRtsoqiZinWqleStKw8dectvfahv3LDIB54m6aDL8TcnhaEh5l30kX9ykTBq15P5egg2PWKJM=w526-h296" width="185" alt="TrekViet Android screenshot from Google Play"> <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbd4Q8e_sfsUoBdmxdB_IaXvjuOLKIEYYEvbs7lvVXr2rNHGcdgT4joibeO3b-dqCQrM7WCmxU-54kRvGLh8yUXHcxaUB7h=w526-h296" width="185" alt="Second TrekViet Android screenshot from Google Play"></a>
 
 </details>
 
