@@ -29,7 +29,9 @@ flowchart TD
     Gateway --> Agent[Python agent service]
 ```
 
-<a href="https://play.google.com/store/apps/details?id=com.trekviet.app&amp;hl=vi"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphblJufiaJE6xnzUQVDxxAeRtsoqiZinWqleStKw8dectvfahv3LDIB54m6aDL8TcnhaEh5l30kX9ykTBq15P5egg2PWKJM=w526-h296" width="185" alt="TrekViet Android screenshot from Google Play"> <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbd4Q8e_sfsUoBdmxdB_IaXvjuOLKIEYYEvbs7lvVXr2rNHGcdgT4joibeO3b-dqCQrM7WCmxU-54kRvGLh8yUXHcxaUB7h=w526-h296" width="185" alt="Second TrekViet Android screenshot from Google Play"></a>
+<a href="https://play.google.com/store/apps/details?id=com.trekviet.app&amp;hl=vi"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphblJufiaJE6xnzUQVDxxAeRtsoqiZinWqleStKw8dectvfahv3LDIB54m6aDL8TcnhaEh5l30kX9ykTBq15P5egg2PWKJM=w526-h296" width="185" alt="TrekViet Android screenshot from Google Play"> <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbd4Q8e_sfsUoBdmxdB_IaXvjuOLKIEYYEvbs7lvVXr2rNHGcdgT4joibeO3b-dqCQrM7WCmxU-54kRvGLh8yUXHcxaUB7h=w526-h296" width="185" alt="Second TrekViet Android screenshot from Google Play">
+<br>
+<img src="assets/trekviet/trail-details.webp" width="185" alt="TrekViet trail details screen"> <img src="assets/trekviet/gps-navigation.webp" width="185" alt="TrekViet outdoor GPS navigation screen"> <img src="assets/trekviet/community.webp" width="185" alt="TrekViet community screen"></a>
 
 </details>
 
