@@ -8,19 +8,70 @@ I build Flutter applications and the backend services that power them, from mobi
 
 [LinkedIn](https://www.linkedin.com/in/levanan19) · [University email](mailto:24520051@gm.uit.edu.vn)
 
-## Featured engineering work
+## Featured projects
 
-| Project | What to explore |
+### 1. XSMN · Full-stack mobile, DevOps and performance engineering
+
+[Repository](https://github.com/LeVanAnUITK19/XSMN) · [Google Play](https://play.google.com/store/apps/details?id=com.myapp.kqxs.miennam&hl=vi) · [API request flow](https://github.com/LeVanAnUITK19/XSMN/blob/main/docs/request_flow.png)
+
+XSMN collects, synchronizes and serves Southern Vietnam lottery results to a Flutter app. The project brings together mobile development, backend delivery, caching, observability and performance testing.
+
+| Engineering area | Implementation |
 | --- | --- |
-| [XSMN](https://github.com/LeVanAnUITK19/XSMN) | Flutter lottery results app, Express and MongoDB API, Redis cache-aside, scheduled ingestion, metrics and k6. [Android app](https://play.google.com/store/apps/details?id=com.myapp.kqxs.miennam) |
-| [TrekViet backend](https://github.com/LeVanAnUITK19/Backend-TrekVN) | Gateway and five backend services, container builds, service-level CI, monitoring and Terraform for a proposed AWS environment. [Android app](https://play.google.com/store/apps/details?id=com.trekviet.app) |
-| [TrekViet admin](https://github.com/LeVanAnUITK19/web-admin-TrekVN) | Supporting React and TypeScript administration portal. |
+| Full-stack mobile | Flutter client and a Node.js/Express REST API backed by MongoDB |
+| Request performance | Redis cache-aside and HTTP cache headers. The k6 script references a Cloudflare Worker. Deployed edge cache rules and hit rates have yet to be verified. |
+| Automated ingestion | Scheduled GitHub Actions and a crawler collect results, validate data and submit updates to the API |
+| Software delivery | Docker, Docker Compose and GitHub Actions CI/CD |
+| Observability and load testing | Prometheus metrics, Grafana dashboards and k6 normal, stress and spike workloads |
 
-## Selected mobile applications
+**Measurement status** · Benchmark figures are pending verification against raw runs with a recorded workload, environment and cache state.
 
-- [Vietnam Fuel Prices](https://github.com/LeVanAnUITK19/XangDau-APP) — Compare fuel prices, view price history and estimate trip costs.
-- [Vietnam Gold Prices](https://github.com/LeVanAnUITK19/GiaVang-App) — Follow gold prices and track personal holdings.
-- [Jackfruit Prices](https://github.com/LeVanAnUITK19/GiaMit-App) — Track agricultural prices and record sales offline.
+<details>
+<summary>Architecture and Android screenshots</summary>
+
+```mermaid
+flowchart TD
+    App[Flutter Android app] --> API[Express REST API]
+    Crawler[Scheduled results crawler] --> API
+    API --> Cache[Redis cache]
+    API -->|Cache miss| Database[MongoDB]
+    Prometheus -->|Scrapes metrics| API
+    Grafana --> Prometheus
+```
+
+<a href="https://play.google.com/store/apps/details?id=com.myapp.kqxs.miennam&amp;hl=vi"><img src="https://play-lh.googleusercontent.com/TjlcUn_IBcCLDrJ_5QywJw5810v0Rb593K4fEF0oOs15JRn8SROcJfh_EufvYXJgdb40QgmfIxGPNV3fhw3u=w526-h296" width="185" alt="XSMN Android screenshot from Google Play"> <img src="https://play-lh.googleusercontent.com/fljvPOpx4__kPClOjTbW-Sk8afbSVyC6ibezO_veYPSf-7QNrDaMfVSkze3yv2cZ3KG13wTtwf2E3c0PPOgwFQY=w526-h296" width="185" alt="Second XSMN Android screenshot from Google Play"></a>
+
+</details>
+
+### 2. TrekViet · Microservices and cloud infrastructure design
+
+[Backend repository](https://github.com/LeVanAnUITK19/Backend-TrekVN) · [Google Play](https://play.google.com/store/apps/details?id=com.trekviet.app&hl=vi)
+
+TrekViet supports hiking discovery and trip tracking. Its gateway routes requests to authentication, trekking, check-in, community and Python agent services. The backend repository includes Docker builds, service-specific CI, observability configuration and Terraform for a proposed single-host AWS environment.
+
+<details>
+<summary>Architecture and Android screenshots</summary>
+
+```mermaid
+flowchart TD
+    Client[Mobile and web clients] --> Gateway[API gateway]
+    Gateway --> Auth[Auth service]
+    Gateway --> Trekking[Trekking service]
+    Gateway --> CheckIn[Check-in service]
+    Gateway --> Community[Community service]
+    Gateway --> Agent[Python agent service]
+```
+
+<a href="https://play.google.com/store/apps/details?id=com.trekviet.app&amp;hl=vi"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphblJufiaJE6xnzUQVDxxAeRtsoqiZinWqleStKw8dectvfahv3LDIB54m6aDL8TcnhaEh5l30kX9ykTBq15P5egg2PWKJM=w526-h296" width="185" alt="TrekViet Android screenshot from Google Play"> <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbd4Q8e_sfsUoBdmxdB_IaXvjuOLKIEYYEvbs7lvVXr2rNHGcdgT4joibeO3b-dqCQrM7WCmxU-54kRvGLh8yUXHcxaUB7h=w526-h296" width="185" alt="Second TrekViet Android screenshot from Google Play"></a>
+
+</details>
+
+## Supporting projects
+
+- [Vietnam Fuel Prices](https://github.com/LeVanAnUITK19/XangDau-APP) — Flutter app for fuel prices, price history and trip cost estimates.
+- [Vietnam Gold Prices](https://github.com/LeVanAnUITK19/GiaVang-App) — Flutter app for gold prices and personal holdings.
+- [Jackfruit Prices](https://github.com/LeVanAnUITK19/GiaMit-App) — Agricultural price tracking and offline sales records.
+- [TrekViet admin portal](https://github.com/LeVanAnUITK19/web-admin-TrekVN) — React and TypeScript administration interface.
 
 ## Technology stack
 
