@@ -70,9 +70,9 @@ flowchart TD
 
 ## Supporting projects
 
+- [Nông Sản Việt](https://github.com/LeVanAnUITK19/GiaNongSan-App) — Agricultural price tracking and local farm records with Flutter, SQLite and a Node.js market data API.
+- **Quản Lý Mùa Vụ** — Offline Flutter and SQLite app for crop seasons, agricultural diaries, expenses, sales and backup and restore. Source is currently private.
 - [Vietnam Fuel Prices](https://github.com/LeVanAnUITK19/XangDau-APP) — Flutter app for fuel prices, price history and trip cost estimates.
-- [Vietnam Gold Prices](https://github.com/LeVanAnUITK19/GiaVang-App) — Flutter app for gold prices and personal holdings.
-- [Jackfruit Prices](https://github.com/LeVanAnUITK19/GiaMit-App) — Agricultural price tracking and offline sales records.
 - [TrekViet admin portal](https://github.com/LeVanAnUITK19/web-admin-TrekVN) — React and TypeScript administration interface.
 
 ## Technology stack
