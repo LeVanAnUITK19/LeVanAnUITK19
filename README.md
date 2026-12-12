@@ -2,7 +2,7 @@
 
 **Software Engineering Student | Full-Stack Mobile Developer | AWS Certified | DevOps & Cloud Engineering**
 
-I build Flutter applications and the backend services that power them, from mobile interfaces and offline data to REST APIs and deployment workflows. I am seeking a **DevOps or Cloud Engineering internship** in Ho Chi Minh City.
+I am seeking a **DevOps or Cloud Engineering internship** in Ho Chi Minh City. I build projects in infrastructure automation, CI/CD, observability and site reliability engineering (SRE), alongside Flutter apps and backend services.
 
 **Education** · Bachelor of Software Engineering, University of Information Technology (VNU-HCM), 2024–2028
 
@@ -68,6 +68,44 @@ flowchart TD
 
 </details>
 
+### 3. OpsPilot AI · AIOps, SRE and infrastructure automation
+
+[Repository](https://github.com/LeVanAnUITK19/OpsPilot-AI) · [Release rehearsal and benchmarks](https://github.com/LeVanAnUITK19/OpsPilot-AI/blob/main/docs/PORTFOLIO.md) · [Milestone evidence](https://github.com/LeVanAnUITK19/OpsPilot-AI/blob/main/PLANS.md) · [GitHub Actions run](https://github.com/LeVanAnUITK19/OpsPilot-AI/actions/runs/48939091186)
+
+OpsPilot AI is an infrastructure operations platform for incident triage and performance analysis. A LangGraph AI agent investigates alerts using scoped Kubernetes, Prometheus and Loki evidence. Operators can request a policy-scoped sandbox restart, obtain independent approval, verify workload readiness and export an auditable incident report.
+
+- **Infrastructure and observability** · Docker Compose and Helm packaging, Kubernetes discovery, Alertmanager ingestion and environment-scoped telemetry.
+- **Security and delivery** · Role-based access control, independent approvals, audit records, and GitHub Actions with Trivy repository and image checks.
+- **Performance engineering** · A bounded k6 sandbox, cache/CDN analytics and scaling observations. Stack includes React, TypeScript, FastAPI, PostgreSQL, Redis and LangGraph.
+
+<details>
+<summary>Architecture, release evidence and screenshots</summary>
+
+```mermaid
+flowchart TD
+    Operator[React console] --> API[FastAPI]
+    Alert[Alertmanager] --> API
+    API --> DB[PostgreSQL and Redis]
+    API --> Agent[LangGraph investigation worker]
+    Agent --> Evidence[Kubernetes, Prometheus and Loki]
+    API --> Approval[Independent approval]
+    Approval --> Restart[Sandbox restart]
+    Restart --> Verify[Readiness verification]
+```
+
+| Evidence | Observed result | Scope |
+| --- | --- | --- |
+| k6 authenticated incident list | **127.92 ms p95** on local WSL and **48.26 ms p95** on a GitHub-hosted runner | 20 viewer sessions and 240 HTTP 200 responses per run. Host environments differ. |
+| Root cause assessment | **20/20** expected outcomes, including **5** inconclusive cases | Curated synthetic evaluation of the deterministic assessor. |
+| Release rehearsal | Approved sandbox restart and readiness verification | Disposable k3d/K3s and Docker Compose fixtures. |
+
+The linked CI run passed the release rehearsal and security scans. Its separate connector provider job failed. Live cloud integrations and production behavior remain unverified.
+
+<a href="https://github.com/LeVanAnUITK19/OpsPilot-AI/blob/main/assets/portfolio/01-incident-timeline.png"><img src="https://raw.githubusercontent.com/LeVanAnUITK19/OpsPilot-AI/main/assets/portfolio/01-incident-timeline.png" width="350" alt="OpsPilot AI incident timeline from the release rehearsal"></a>
+<a href="https://github.com/LeVanAnUITK19/OpsPilot-AI/blob/main/assets/portfolio/03-verification.png"><img src="https://raw.githubusercontent.com/LeVanAnUITK19/OpsPilot-AI/main/assets/portfolio/03-verification.png" width="350" alt="OpsPilot AI workload readiness verification from the release rehearsal"></a>
+
+</details>
+
 ## Supporting projects
 
 - [Nông Sản Việt](https://github.com/LeVanAnUITK19/GiaNongSan-App) — Agricultural price tracking and local farm records with Flutter, SQLite and a Node.js market data API.
@@ -82,7 +120,9 @@ flowchart TD
 | Full-stack mobile | Flutter, Dart, Android, SQLite, REST integrations |
 | Backend engineering | Node.js, Express, Fastify, MongoDB, Redis |
 | Web development | React, TypeScript, Vite |
-| DevOps and cloud | Docker, Docker Compose, GitHub Actions, Terraform, Prometheus, Grafana, k6 |
+| DevOps and cloud | Docker, Docker Compose, Kubernetes (K3s), Helm, GitHub Actions, Terraform, Trivy |
+| Observability and performance | Prometheus, Grafana, Loki, Alertmanager, k6 |
+| AIOps and backend | Python, FastAPI, LangGraph, PostgreSQL, Redis |
 
 **Currently learning** · Operating services on AWS, K3s deployments and GitOps with Argo CD.
 
